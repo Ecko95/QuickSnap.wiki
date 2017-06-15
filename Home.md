@@ -4,7 +4,5 @@ To access QuickSnap, user's must sign in to our email list in order to access it
 
 QuickSnap is currently in its alpha stage are some bugs are still present and some features have not yet be implemented.
 
-## Features
-* Gallery viewer photos and videos
-* Photo editor with basic image processing filters.
+
  
