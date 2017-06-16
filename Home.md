@@ -1,3 +1,5 @@
+![share](https://github.com/Ecko95/QuickSnap/blob/master/app/src/main/ic_share-web.png)
+
 ![promo2](https://github.com/Ecko95/QuickSnap/blob/master/app/src/main/promo.png)
 
 ![promo](https://github.com/Ecko95/QuickSnap/blob/master/app/src/main/promo.png)# Welcome to the QuickSnap wiki!
