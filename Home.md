@@ -1,4 +1,4 @@
-![logo](https://github.com/Ecko95/QuickSnap/blob/master/app/src/main/quicksnap_logo-web.png)# Welcome to the QuickSnap wiki!
+![logo](https://github.com/Ecko95/QuickSnap/blob/master/app/src/main/promo.png)# Welcome to the QuickSnap wiki!
 
 To access QuickSnap, user's must sign in to our email list in order to access its contents, this is to protect our application and monitor our test results. 
 
